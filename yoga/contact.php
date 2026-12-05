@@ -42,7 +42,7 @@ if (!$erreurs) {
         $stmt->execute([$nom, $email, $message, date('Y-m-d H:i:s')]);
     } catch (Throwable $ex) {
         error_log('Formulaire de contact : ' . $ex->getMessage());
-        $erreurs[] = 'Un problème technique empêche l\'envoi. Écrivez-moi directement par e-mail.';
+        $erreurs[] = 'Un problème technique empêche l\'envoi. Merci de réessayer un peu plus tard.';
     }
 }
 

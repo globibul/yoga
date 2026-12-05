@@ -197,10 +197,6 @@ require __DIR__ . '/inc/header.php';
     <div>
       <h2>Contact</h2>
       <p class="lead">Une question, une séance d'essai, un remplacement ? Écrivez-moi.</p>
-      <ul class="contact-list">
-        <li>E-mail : <a href="mailto:<?= e($D['email']) ?>"><?= e($D['email']) ?></a></li>
-        <li>Téléphone : <?php if ($D['telephone']): ?><a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $D['telephone'])) ?>"><?= e($D['telephone']) ?></a><?php else: ?><?= val(null) ?><?php endif; ?></li>
-      </ul>
     </div>
 
     <form class="form" action="contact.php" method="post" novalidate>
