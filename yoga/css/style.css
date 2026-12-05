@@ -206,3 +206,12 @@ mark.todo { background: #FFF1D6; color: #7A4A00; border: 1px dashed var(--dore);
 .section-contact { background: var(--fond); }
 .card-link { margin-top: .75rem !important; font-weight: 600; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Mode lecture : pas de sélection de texte, curseur normal ----------
+   Exceptions : champs de formulaire, adresses e-mail, contenu de la page admin. */
+body { -webkit-user-select: none; user-select: none; cursor: default; }
+a, button, summary, .btn { cursor: pointer; }
+input, textarea, a[href^="mailto:"], .messages, .code {
+  -webkit-user-select: text; user-select: text;
+}
+input, textarea { cursor: text; }
