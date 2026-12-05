@@ -1,0 +1,54 @@
+# Déploiement automatique du site yoga sur l'hébergeur, par FTP.
+# Se lance à chaque push sur main qui modifie le dossier yoga/,
+# ou à la main depuis l'onglet « Actions » du dépôt (bouton « Run workflow »).
+# Réglages : voir DEPLOIEMENT.md à la racine du dépôt.
+name: Déployer le site yoga
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "yoga/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+# Un seul déploiement à la fois.
+concurrency:
+  group: deploiement-yoga
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Envoi FTP
+    runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    steps:
+      - name: Vérifier que les secrets FTP sont configurés
+        if: env.FTP_SERVER == ''
+        run: |
+          echo "::warning::Secrets FTP absents : rien n'est déployé. Voir DEPLOIEMENT.md."
+
+      - name: Récupérer le code
+        if: env.FTP_SERVER != ''
+        uses: actions/checkout@v6
+
+      - name: Envoyer le dossier yoga/ sur le serveur
+        if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          port: ${{ vars.FTP_PORT || '21' }}
+          local-dir: ./yoga/
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          # config.php reste sur le serveur : jamais envoyé, jamais supprimé.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            config.php
+            README.md
+            sql/**

@@ -40,6 +40,8 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 ## Mise en ligne
 
+**Déploiement automatique :** à chaque push sur `main`, GitHub envoie ce dossier sur l'hébergeur par FTP. Réglages dans [DEPLOIEMENT.md](../DEPLOIEMENT.md). Les étapes 2 à 6 ci-dessous restent à faire une fois sur le serveur.
+
 1. **Envoyer les fichiers** dans un dossier `yoga` du site (FTP ou gestionnaire de fichiers de l'hébergeur).
 2. **Créer une base MySQL** dans le panneau de l'hébergeur. Notez l'hôte, le nom de la base, l'utilisateur et le mot de passe.
 3. **Créer la table** : dans phpMyAdmin, sélectionnez la base, onglet « SQL », collez le contenu de `sql/schema.sql`, exécutez.
