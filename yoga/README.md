@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V2.2026.12.05.15.46**
+Version : **V3.2026.12.05.15.57**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,5 +66,6 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V3.2026.12.05.15.57 | Nouveau sous-titre d'accueil : « Découvrir et vivre une expérience à travers la pratique d'un cours de yoga » |
 | V2.2026.12.05.15.46 | Photo en fond du bandeau d'accueil (voile bleu, texte blanc, bouton doré) ; déploiement SFTP vers Gandi |
 | V1.2026.12.05.09.39 | Première version : page unique, formulaire enregistré dans MySQL, page admin, mentions légales et confidentialité, logo Omi |
