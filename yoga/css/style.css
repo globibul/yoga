@@ -102,7 +102,6 @@ nav .nav-cta:hover { background: #013777; }
 }
 .hero-inner { max-width: 46rem; }
 .hero h1 { color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
-.hero-name { font-family: var(--titres); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #FFE2B0; margin: 0 0 .75rem; font-size: .95rem; }
 .hero-sub { font-size: clamp(1.1rem, 3.5vw, 1.3rem); color: #F1F5FB; margin: 0 0 2rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
 .hero .btn { background: var(--dore); border-color: var(--dore); color: #1A1300; }
 .hero .btn:hover { background: #FFC56A; border-color: #FFC56A; }
