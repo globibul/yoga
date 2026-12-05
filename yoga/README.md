@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V1.2026.12.05.09.39**
+Version : **V2.2026.12.05.15.46**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -19,7 +19,7 @@ Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.
 | `sql/schema.sql` | Création de la table `messages` |
 | `css/style.css` | Mise en forme (couleurs du logo Omi) |
 | `fonts/` | Police Quicksand, hébergée sur le site (licence SIL OFL) |
-| `images/` | Logos Omi et icône d'onglet |
+| `images/` | Logos Omi, icône d'onglet, photo du bandeau d'accueil (`fond-accueil.jpg` et sa version téléphone `fond-accueil-1000.jpg`) |
 
 ## Modifier le site
 
@@ -66,4 +66,5 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V2.2026.12.05.15.46 | Photo en fond du bandeau d'accueil (voile bleu, texte blanc, bouton doré) ; déploiement SFTP vers Gandi |
 | V1.2026.12.05.09.39 | Première version : page unique, formulaire enregistré dans MySQL, page admin, mentions légales et confidentialité, logo Omi |
