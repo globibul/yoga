@@ -109,6 +109,30 @@ require __DIR__ . '/inc/header.php';
         <p>Pour les coureurs et pratiquants d'endurance : travailler la mobilité, la respiration et l'attention aux sensations, en complément de l'entraînement.</p>
       </li>
     </ul>
+
+    <h3 id="materiel" class="sub-h">Le matériel utilisé</h3>
+    <ul class="cards cards-mat">
+      <li class="card">
+        <h3>Le tapis</h3>
+        <p>Une surface antidérapante pour des appuis stables, base de chaque posture.</p>
+      </li>
+      <li class="card">
+        <h3>La sangle</h3>
+        <p>Elle prolonge les bras et aide à garder l'alignement quand le corps n'atteint pas encore la forme complète de la posture.</p>
+      </li>
+      <li class="card">
+        <h3>Les briques</h3>
+        <p>Elles rapprochent le sol, soutiennent le corps et permettent d'ajuster la posture à chacun.</p>
+      </li>
+      <li class="card">
+        <h3>Les élastiques</h3>
+        <p>Ils offrent une résistance douce pour éveiller le tonus et sentir la direction d'un mouvement.</p>
+      </li>
+      <li class="card">
+        <h3>Les balles</h3>
+        <p>Placées sous les pieds ou contre le corps, elles éveillent les sensations et affinent l'écoute.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
