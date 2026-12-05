@@ -33,11 +33,7 @@ return [
     // --- Mentions légales ---
     'statut_juridique' => null,   // ex. 'Entrepreneur individuel (EI)'
     'siret'            => null,   // 14 chiffres
-    'immatriculation'  => null,   // RNE ou RCS selon l'activité
-    'adresse_domiciliation' => null,
-    'tva'              => null,   // 'Non applicable' si vous n'êtes pas assujetti
     'hebergeur'        => null,   // nom, adresse, téléphone de l'hébergeur
-    'cgv'              => null,   // obligatoires si vous vendez à des particuliers via le site
 
     // --- Confidentialité ---
     'base_legale'      => null,
