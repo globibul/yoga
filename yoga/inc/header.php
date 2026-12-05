@@ -28,6 +28,7 @@ $accueil = page_courante() === 'index.php' ? '' : 'index.php';
         <li><a href="<?= $accueil ?>#approche">Approche</a></li>
         <li><a href="<?= $accueil ?>#a-propos">À propos</a></li>
         <li><a href="<?= $accueil ?>#cours">Cours</a></li>
+        <li><a href="<?= $accueil ?>#materiel">Matériel</a></li>
         <li><a href="<?= $accueil ?>#infos">Infos</a></li>
         <li><a href="<?= $accueil ?>#faq">Questions</a></li>
         <li><a class="nav-cta" href="<?= $accueil ?>#contact">Contact</a></li>

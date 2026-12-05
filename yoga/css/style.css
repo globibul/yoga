@@ -203,3 +203,6 @@ mark.todo { background: #FFF1D6; color: #7A4A00; border: 1px dashed var(--dore);
 .cards-mat { grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: .85rem; }
 .cards-mat .card { padding: 1.15rem; }
 .cards-mat .card p { font-size: .97rem; }
+.section-contact { background: var(--fond); }
+.card-link { margin-top: .75rem !important; font-weight: 600; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

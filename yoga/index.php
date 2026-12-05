@@ -109,12 +109,17 @@ require __DIR__ . '/inc/header.php';
         <p>Pour les coureurs et pratiquants d'endurance : travailler la mobilité, la respiration et l'attention aux sensations, en complément de l'entraînement.</p>
       </li>
     </ul>
+  </div>
+</section>
 
-    <h3 id="materiel" class="sub-h">Le matériel utilisé</h3>
+<section id="materiel" class="section section-alt">
+  <div class="wrap">
+    <h2>Le matériel utilisé</h2>
     <ul class="cards cards-mat">
       <li class="card">
         <h3>Le tapis</h3>
         <p>Une surface antidérapante pour des appuis stables, base de chaque posture.</p>
+        <p class="card-link"><a href="https://chin-mudra.yoga/" target="_blank" rel="noopener">Tapis Chin Mudra<span class="visually-hidden"> (nouvelle fenêtre)</span> ↗</a></p>
       </li>
       <li class="card">
         <h3>La sangle</h3>
@@ -136,7 +141,7 @@ require __DIR__ . '/inc/header.php';
   </div>
 </section>
 
-<section id="infos" class="section section-alt">
+<section id="infos" class="section">
   <div class="wrap">
     <h2>Infos pratiques</h2>
     <dl class="infos">
@@ -149,7 +154,7 @@ require __DIR__ . '/inc/header.php';
   </div>
 </section>
 
-<section id="faq" class="section">
+<section id="faq" class="section section-alt">
   <div class="wrap prose">
     <h2>Questions fréquentes</h2>
     <details>
