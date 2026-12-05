@@ -31,9 +31,16 @@ return [
     'organisme_prepa_mentale' => null, // facultatif : organisme et année ; null = rien d'affiché
 
     // --- Mentions légales ---
-    'statut_juridique' => null,   // ex. 'Entrepreneur individuel (EI)'
+    // Source : entreprendre.service-public.gouv.fr/vosdroits/F37351 (vérifié le 13 octobre 2026)
+    'statut_juridique' => null,   // ex. 'Entrepreneur individuel (EI)' ; « EI » est obligatoire pour un entrepreneur individuel
+    'adresse_domiciliation' => null, // adresse de domiciliation de l'entreprise (obligatoire)
     'siret'            => null,   // 14 chiffres
-    'hebergeur'        => null,   // nom, adresse, téléphone de l'hébergeur
+    'rne'              => null,   // numéro d'immatriculation au RNE (registre national des entreprises)
+    'tva'              => null,   // numéro de TVA intracommunautaire, ou 'Non applicable' si vous n'êtes pas assujetti
+    'directeur_publication' => 'Boris Chevalier',
+    'hebergeur_nom'    => 'Gandi SAS',  // à vérifier dans votre espace Gandi
+    'hebergeur_adresse' => null,  // adresse postale de l'hébergeur
+    'hebergeur_telephone' => null, // téléphone de l'hébergeur
 
     // --- Confidentialité ---
     'base_legale'      => null,

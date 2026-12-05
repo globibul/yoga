@@ -8,14 +8,16 @@ require __DIR__ . '/inc/header.php';
   <h1>Confidentialité</h1>
 
   <h2>Formulaire de contact</h2>
-  <p>Responsable du traitement : <?= e($D['nom']) ?>. Les informations envoyées (nom, e-mail, message) servent uniquement à répondre à la demande.</p>
+  <p>Responsable du traitement : <?= e($D['nom']) ?> (adresse et coordonnées complètes dans les <a href="mentions-legales.php">mentions légales</a>). Les informations envoyées (nom, e-mail, message) servent uniquement à répondre à la demande.</p>
+  <p>Les trois champs sont obligatoires : sans eux, je ne peux pas vous répondre.</p>
   <ul class="list">
     <li>Base légale : <?= val($D['base_legale']) ?></li>
     <li>Destinataires : <?= e($D['nom']) ?> et les prestataires techniques (<?= val($D['prestataires']) ?>)</li>
     <li>Durée de conservation : <?= val($D['conservation']) ?></li>
     <li>Transferts hors Union européenne : <?= val($D['transferts_hors_ue'], 'selon la messagerie et l\'hébergeur') ?></li>
   </ul>
-  <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données à l'adresse <a href="mailto:<?= e($D['email']) ?>"><?= e($D['email']) ?></a>, et saisir la CNIL.</p>
+  <p>Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement, ou vous opposer à ce traitement, en écrivant à <a href="mailto:<?= e($D['email']) ?>"><?= e($D['email']) ?></a>.</p>
+  <p>Si vous estimez que vos données ne sont pas traitées conformément aux règles, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>).</p>
 
   <h2>Cookies</h2>
   <p>Ce site n'utilise aucun traceur ni cookie publicitaire ou de mesure d'audience. Il dépose un seul cookie technique (« omi_session »), qui sert à sécuriser le formulaire de contact. Il est supprimé à la fermeture du navigateur.</p>
