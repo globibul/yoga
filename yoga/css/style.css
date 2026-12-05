@@ -192,3 +192,10 @@ mark.todo { background: #FFF1D6; color: #7A4A00; border: 1px dashed var(--dore);
 .msg-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
 .badge { background: var(--dore); color: #3D2600; font-size: .75rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; }
 .code { background: var(--fond-alt); padding: 1rem; border-radius: 10px; overflow-x: auto; font-size: .85rem; }
+
+/* ---------- Ce que la pratique peut vous apporter ---------- */
+.section-apports { padding-bottom: clamp(2rem, 6vw, 3.5rem); }
+.apports { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.apports li { padding-left: 1.1rem; border-left: 3px solid var(--dore); }
+.apports h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
+.apports p { margin: 0; color: var(--texte-doux); }

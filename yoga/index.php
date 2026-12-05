@@ -22,6 +22,38 @@ require __DIR__ . '/inc/header.php';
   </div>
 </section>
 
+<section id="apports" class="section section-alt section-apports">
+  <div class="wrap">
+    <h2>Ce que la pratique peut vous apporter</h2>
+    <ul class="apports">
+      <li>
+        <h3>Une posture plus juste</h3>
+        <p>Des appuis stables, des alignements respectés, un tonus ajusté : ni relâché, ni crispé.</p>
+      </li>
+      <li>
+        <h3>Un souffle vécu</h3>
+        <p>La posture est placée pour que le souffle circule et puisse être pleinement ressenti.</p>
+      </li>
+      <li>
+        <h3>Mobilité et attention aux sensations</h3>
+        <p>Un corps qui bouge avec plus de liberté, et une écoute plus fine de ce qu'il exprime.</p>
+      </li>
+      <li>
+        <h3>Se connecter, se reconnecter</h3>
+        <p>Le corps, le souffle et le mental se retrouvent. Un retour à soi, à l'écart du rythme du quotidien.</p>
+      </li>
+      <li>
+        <h3>Être présent</h3>
+        <p>Une attention tournée vers l'instant, vers ce qui se joue en silence dans le corps.</p>
+      </li>
+      <li>
+        <h3>Se rendre disponible</h3>
+        <p>Sans chercher de résultat, se mettre en disposition d'écoute et laisser apparaître ce qui se présente.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <section id="approche" class="section">
   <div class="wrap">
     <h2>Mon approche</h2>

@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V5.2026.12.05.15.59**
+Version : **V6.2026.12.05.16.01**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V6.2026.12.05.16.01 | Nouvelle section « Ce que la pratique peut vous apporter » sous l'accueil (6 apports), lien « Apports » dans le menu |
 | V5.2026.12.05.15.59 | Bouton de l'accueil : « Me contacter » devient « Prendre contact » |
 | V4.2026.12.05.15.59 | Retrait du nom « Boris Chevalier » au-dessus du titre de l'accueil (il reste dans l'en-tête) |
 | V3.2026.12.05.15.57 | Nouveau sous-titre d'accueil : « Découvrir et vivre une expérience à travers la pratique d'un cours de yoga » |

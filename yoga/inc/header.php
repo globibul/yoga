@@ -24,6 +24,7 @@ $accueil = page_courante() === 'index.php' ? '' : 'index.php';
     </a>
     <nav aria-label="Navigation principale">
       <ul>
+        <li><a href="<?= $accueil ?>#apports">Apports</a></li>
         <li><a href="<?= $accueil ?>#approche">Approche</a></li>
         <li><a href="<?= $accueil ?>#a-propos">À propos</a></li>
         <li><a href="<?= $accueil ?>#cours">Cours</a></li>
