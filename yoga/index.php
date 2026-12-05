@@ -164,19 +164,19 @@ require __DIR__ . '/inc/header.php';
     <h2>Questions fréquentes</h2>
     <details>
       <summary>Faut-il être souple ou avoir déjà pratiqué ?</summary>
-      <p>Non. Les séances sont accessibles à tous les niveaux.</p>
+      <p>Non. Chacun pratique avec sa condition du moment. Le yoga vise à relâcher ce qui est tendu et à tonifier ce qui est faible, pour chercher un équilibre.</p>
     </details>
     <details>
       <summary>Que faut-il apporter ?</summary>
-      <p>Une tenue confortable. <?= val($D['tapis_fourni'], 'tapis fourni ou non') ?></p>
+      <p>Simplement une tenue confortable. Vous pouvez apporter votre tapis. Les sangles, balles, briques et élastiques sont apportés par l'enseignant.</p>
     </details>
     <details>
       <summary>J'ai une blessure ou un problème de santé.</summary>
-      <p>Parlez-en avant la première séance et demandez l'avis de votre médecin.</p>
+      <p>En cas de blessure ou d'opération (par exemple la pose d'une prothèse), informez l'enseignant avant la séance. De même si vous traversez des périodes de migraines. En cas de doute, demandez aussi l'avis de votre médecin.</p>
     </details>
     <details>
       <summary>Peut-on essayer une séance ?</summary>
-      <p><?= val($D['cours_essai'], "conditions d'un cours d'essai") ?></p>
+      <p>Oui, il est tout à fait possible d'organiser une séance d'essai pour vous faire une idée plus précise. C'est d'ailleurs toujours ainsi que cela commence.</p>
     </details>
   </div>
 </section>

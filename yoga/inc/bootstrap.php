@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 // Numéro de version affiché en pied de page (format VX.Année.mois.jour.heure.minute).
-const SITE_VERSION = 'V11.2026.12.05.22.57';
+const SITE_VERSION = 'V12.2026.12.05.23.18';
 
 date_default_timezone_set('Europe/Paris');
 mb_internal_encoding('UTF-8');
