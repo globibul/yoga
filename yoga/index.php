@@ -101,13 +101,13 @@ require __DIR__ . '/inc/header.php';
     <h2>Cours</h2>
     <ul class="cards">
       <li class="card">
-        <h3>Cours du vendredi</h3>
+        <h3>Les cours du vendredi (4 places)</h3>
         <p>En fin de journée, chez moi, en petit groupe.</p>
         <p class="card-meta">Places : <?= val($D['places'], 'confirmer « petit groupe » et le nombre de places') ?></p>
       </li>
       <li class="card">
-        <h3>Remplacements et cours réguliers</h3>
-        <p>Pour les associations et les studios : une pratique alliant rigueur posturale et écoute du souffle, tous niveaux.</p>
+        <h3>Remplacements</h3>
+        <p>Pour les studios et les associations : des cours dispensés en groupe, avec une attention particulière portée à votre pratique, pour vous assurer que vous faites bien, sans en faire trop, et laisser le souffle se développer.</p>
       </li>
       <li class="card">
         <h3>Yoga pour les sportifs</h3>

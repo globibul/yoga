@@ -21,7 +21,7 @@ return [
     'ville'            => 'Paris Sud',
     'horaire_vendredi' => null,
     'duree_seance'     => null,
-    'places'           => null,   // nombre de places du cours du vendredi
+    'places'           => 4,      // nombre de places du cours du vendredi
     'tarifs'           => null,
     'zone_remplacements' => null,
     'tapis_fourni'     => null,   // ex. 'Les tapis sont fournis.'
