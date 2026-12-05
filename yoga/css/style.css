@@ -215,3 +215,13 @@ input, textarea, a[href^="mailto:"], .messages, .code {
   -webkit-user-select: text; user-select: text;
 }
 input, textarea { cursor: text; }
+
+/* ---------- Mon approche : photo + cartes ---------- */
+.approche-grid { display: grid; gap: 1.5rem; }
+.approche-photo { margin: 0; }
+.approche-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; max-height: 32rem; object-fit: cover; object-position: center 60%; border-radius: var(--rayon); }
+.cards-stack { grid-template-columns: 1fr; }
+@media (min-width: 860px) {
+  .approche-grid { grid-template-columns: 22rem 1fr; align-items: stretch; }
+  .approche-photo img { height: 100%; min-height: 26rem; max-height: none; aspect-ratio: auto; object-position: center 30%; }
+}

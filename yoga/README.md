@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V10.2026.12.05.20.02**
+Version : **V11.2026.12.05.22.57**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V11.2026.12.05.22.57 | Photo de la statue ailée dans « Mon approche » (à gauche des cartes sur ordinateur, au-dessus sur téléphone) |
 | V10.2026.12.05.20.02 | Mode lecture : sélection du texte désactivée et curseur normal sur le texte (sauf formulaire, adresses e-mail et page admin) |
 | V9.2026.12.05.16.22 | « Le matériel utilisé » devient une section à part (lien « Matériel » dans le menu) ; lien vers les tapis Chin Mudra (chin-mudra.yoga) |
 | V8.2026.12.05.16.06 | Partie « Le matériel utilisé » dans la section Cours : tapis, sangle, briques, élastiques, balles |

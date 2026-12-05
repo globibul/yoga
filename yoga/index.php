@@ -57,7 +57,11 @@ require __DIR__ . '/inc/header.php';
 <section id="approche" class="section">
   <div class="wrap">
     <h2>Mon approche</h2>
-    <ul class="cards">
+    <div class="approche-grid">
+    <figure class="approche-photo">
+      <img src="images/posture.jpg" srcset="images/posture-600.jpg 600w, images/posture.jpg 900w" sizes="(min-width: 860px) 360px, 100vw" width="900" height="1200" loading="lazy" alt="Statue ailée d'un temple, bras levés, soutenant l'avancée du toit, solidement ancrée sur ses appuis">
+    </figure>
+    <ul class="cards cards-stack">
       <li class="card">
         <h3>Précision incarnée</h3>
         <p>Le corps s'éveille par une pédagogie précise, dans la transmission de Nil Hahoutoff.</p>
@@ -71,6 +75,7 @@ require __DIR__ . '/inc/header.php';
         <p>La pratique s'adapte à votre corps plutôt qu'à un idéal de posture.</p>
       </li>
     </ul>
+    </div>
   </div>
 </section>
 
