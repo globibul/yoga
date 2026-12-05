@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V16.2026.12.05.23.53**
+Version : **V17.2026.12.05.23.59**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V17.2026.12.05.23.59 | « À propos » : plus de [À COMPLÉTER] après « Formation en préparation mentale » |
 | V16.2026.12.05.23.53 | Photo de l'abri rocheux aux peintures du Bouddha dans « À propos » |
 | V15.2026.12.05.23.51 | Cours : « Les cours du vendredi (4 places) » ; « Remplacements » pour les studios et associations (cours en groupe, attention à la pratique, laisser le souffle se développer) |
 | V14.2026.12.05.23.47 | Présentation : « trouve ses limites » devient « s'adapte à ses limites » |

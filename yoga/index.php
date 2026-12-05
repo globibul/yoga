@@ -96,7 +96,7 @@ require __DIR__ . '/inc/header.php';
       <li>École Française de Yoga : quatre années, plus de 1000 heures</li>
       <li>Transmission de Nil Hahoutoff, reçue auprès de Patrick Tomatis</li>
       <li>Yoga de l'Énergie, reçu auprès de Gianna Dupont</li>
-      <li>Formation en préparation mentale<?= $D['organisme_prepa_mentale'] !== null ? ' (' . e($D['organisme_prepa_mentale']) . ')' : ' ' . val(null, 'organisme et année, si vous souhaitez les afficher') ?></li>
+      <li>Formation en préparation mentale<?= $D['organisme_prepa_mentale'] !== null ? ' (' . e($D['organisme_prepa_mentale']) . ')' : '' ?></li>
     </ul>
     </div>
     </div>

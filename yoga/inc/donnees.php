@@ -28,7 +28,7 @@ return [
     'cours_essai'      => null,   // conditions d'un cours d'essai
 
     // --- Formation ---
-    'organisme_prepa_mentale' => null, // organisme et année, si vous souhaitez les afficher
+    'organisme_prepa_mentale' => null, // facultatif : organisme et année ; null = rien d'affiché
 
     // --- Mentions légales ---
     'statut_juridique' => null,   // ex. 'Entrepreneur individuel (EI)'
