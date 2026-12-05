@@ -83,7 +83,7 @@ require __DIR__ . '/inc/header.php';
   <div class="wrap prose">
     <h2>À propos</h2>
     <p>Ingénieur de formation, je porte depuis l'enfance un besoin profond de canaliser mon énergie par le mouvement. Le sport a longtemps été ce chemin — course à pied, endurance, jusqu'à un Ironman. Mais c'est en découvrant le yoga, autour de la trentaine, que j'ai trouvé un espace où le corps, le souffle et le mental cessent d'être séparés.</p>
-    <p>Ma pratique sportive de longue date m'a donné une connaissance intime de l'anatomie et du corps en mouvement — comment il se fatigue, se répare, trouve ses limites et les dépasse. Cette expérience concrète du corps sous l'effort m'aide aujourd'hui à guider chaque pratiquant avec justesse, en respectant sa physiologie propre plutôt qu'un idéal de posture.</p>
+    <p>Ma pratique sportive de longue date m'a donné une connaissance intime de l'anatomie et du corps en mouvement — comment il se fatigue, se répare, s'adapte à ses limites et les dépasse. Cette expérience concrète du corps sous l'effort m'aide aujourd'hui à guider chaque pratiquant avec justesse, en respectant sa physiologie propre plutôt qu'un idéal de posture.</p>
     <p>Ma pratique de coach en entreprise et ma formation en préparation mentale m'ont appris une chose essentielle : accompagner, c'est d'abord être présent — à l'autre, à ce qui se joue en silence dans un corps qui cherche son équilibre. C'est cette présence que je souhaite mettre au service de mon enseignement du yoga.</p>
 
     <h3 id="formation">Formation</h3>
