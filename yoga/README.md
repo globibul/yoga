@@ -1,0 +1,67 @@
+# Site yoga – Boris Chevalier
+
+Version : **V1.2026.12.05.09.39**
+Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
+Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
+
+## Contenu du dossier
+
+| Fichier | Rôle |
+|---|---|
+| `index.php` | Page principale (Accueil, Mon approche, À propos, Formation, Cours, Infos pratiques, Questions fréquentes, Contact) |
+| `mentions-legales.php`, `confidentialite.php` | Pages liées en pied de page |
+| `contact.php` | Traite le formulaire : vérifications, enregistrement dans MySQL, e-mail facultatif |
+| `admin.php` | Page privée, protégée par mot de passe, pour lire les messages reçus |
+| `inc/donnees.php` | **Toutes les informations à compléter** (horaires, tarifs, SIRET…) |
+| `inc/bootstrap.php` | Fonctions communes et **numéro de version** |
+| `inc/header.php`, `inc/footer.php` | En-tête et pied de page communs |
+| `config.example.php` | Modèle de configuration (MySQL, e-mail, mot de passe admin) |
+| `sql/schema.sql` | Création de la table `messages` |
+| `css/style.css` | Mise en forme (couleurs du logo Omi) |
+| `fonts/` | Police Quicksand, hébergée sur le site (licence SIL OFL) |
+| `images/` | Logos Omi et icône d'onglet |
+
+## Modifier le site
+
+- **Informations manquantes** : ouvrez `inc/donnees.php` et remplacez chaque `null` par la valeur entre guillemets. Tant qu'une valeur manque, le site affiche « [À COMPLÉTER] » surligné en jaune. Aucun ne doit rester en ligne.
+- **Textes** : ils sont directement dans `index.php`, lisibles entre les balises.
+- **Couleurs** : en haut de `css/style.css` (variables `--bleu`, `--dore`…).
+- **Nouvelle version** : changez `SITE_VERSION` dans `inc/bootstrap.php` (format VX.Année.mois.jour.heure.minute), la version en haut de ce README, et ajoutez une ligne à l'historique.
+
+## Aperçu sur votre ordinateur
+
+PHP doit être installé. Depuis le dossier **parent** de `yoga` :
+
+```bash
+php -S localhost:8000
+```
+
+Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir ci-dessous) ; le reste s'affiche sans.
+
+## Mise en ligne
+
+1. **Envoyer les fichiers** dans un dossier `yoga` du site (FTP ou gestionnaire de fichiers de l'hébergeur).
+2. **Créer une base MySQL** dans le panneau de l'hébergeur. Notez l'hôte, le nom de la base, l'utilisateur et le mot de passe.
+3. **Créer la table** : dans phpMyAdmin, sélectionnez la base, onglet « SQL », collez le contenu de `sql/schema.sql`, exécutez.
+4. **Configurer** : copiez `config.example.php` sous le nom `config.php` et remplissez les identifiants. Ne partagez jamais `config.php`.
+5. **Mot de passe admin** : ouvrez `…/yoga/admin.php`, choisissez un mot de passe, et collez la ligne obtenue dans `config.php`.
+6. **Tester** : envoyez un message avec le formulaire, puis lisez-le sur `admin.php`.
+7. **E-mail de notification (facultatif)** : indiquez une adresse dans `notification_email` de `config.php`. L'envoi utilise la fonction `mail()` de PHP ; selon l'hébergeur, elle peut être désactivée ou les e-mails peuvent arriver dans les indésirables. À tester.
+8. **Relire** sur téléphone et ordinateur : plus aucun « [À COMPLÉTER] ».
+
+### Sécurité
+
+- Les dossiers `inc/` et `sql/` contiennent un fichier `.htaccess` qui en interdit l'accès direct. Il ne fonctionne qu'avec un serveur Apache ; demandez à l'hébergeur si c'est le cas.
+- Utilisez le site en **https** pour protéger le mot de passe de `admin.php`.
+- Le formulaire est protégé par un jeton de sécurité, un champ piège anti-robots et un délai minimal de 3 secondes. Les requêtes SQL sont préparées.
+
+## Technique
+
+- PHP avec l'extension PDO MySQL. Testé avec PHP 8.3 et MariaDB ; je pense qu'il fonctionne dès PHP 7.4, sans l'avoir vérifié.
+- Aucun traceur, aucun service externe. Un seul cookie technique (`omi_session`) pour le formulaire et la page admin.
+
+## Historique
+
+| Version | Changements |
+|---|---|
+| V1.2026.12.05.09.39 | Première version : page unique, formulaire enregistré dans MySQL, page admin, mentions légales et confidentialité, logo Omi |

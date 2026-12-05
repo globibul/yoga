@@ -1,0 +1,37 @@
+<?php
+/** @var array $D  @var string $titre  @var string $description */
+$accueil = page_courante() === 'index.php' ? '' : 'index.php';
+?><!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><?= e($titre) ?></title>
+<meta name="description" content="<?= e($description) ?>">
+<?php if (!empty($noindex)): ?><meta name="robots" content="noindex, nofollow">
+<?php endif; ?>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/quicksand-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=<?= e(SITE_VERSION) ?>">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="<?= $accueil ?: '#accueil' ?>">
+      <span class="brand-logo"><?php readfile(__DIR__ . '/../images/logo-omi-light.svg'); ?></span>
+      <span class="brand-name"><?= e($D['nom']) ?></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="<?= $accueil ?>#approche">Approche</a></li>
+        <li><a href="<?= $accueil ?>#a-propos">À propos</a></li>
+        <li><a href="<?= $accueil ?>#cours">Cours</a></li>
+        <li><a href="<?= $accueil ?>#infos">Infos</a></li>
+        <li><a href="<?= $accueil ?>#faq">Questions</a></li>
+        <li><a class="nav-cta" href="<?= $accueil ?>#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">

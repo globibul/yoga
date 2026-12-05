@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-labelledby="logo-omi-ref-titre">
+  <title id="logo-omi-ref-titre">Omi</title>
+  <defs>
+    <clipPath id="omiref-inner"><circle cx="627" cy="613" r="514"/></clipPath>
+    <clipPath id="omiref-legs">
+      <path d="M627,790 C727,760 800,746 880,746 C960,746 1015,765 1015,790 C1015,815 960,835 880,835 C800,835 727,820 627,790 C527,760 454,746 374,746 C294,746 239,765 239,790 C239,815 294,835 374,835 C454,835 527,820 627,790 Z"/>
+    </clipPath>
+  </defs>
+  <circle cx="627" cy="613" r="527" fill="#ffffff" stroke="#014699" stroke-width="26"/>
+  <g fill="none" stroke="#F8B143" stroke-width="1.5" opacity="0.85" clip-path="url(#omiref-inner)">
+    <circle cx="627" cy="613" r="470"/>
+    <line x1="627" y1="90" x2="627" y2="1140"/>
+    <rect x="500" y="425" width="497" height="307"/>
+    <rect x="500" y="425" width="307" height="307"/>
+    <rect x="807" y="425" width="190" height="190"/>
+    <rect x="880" y="615" width="117" height="117"/>
+    <rect x="807" y="659" width="73" height="73"/>
+    <rect x="807" y="615" width="44" height="44"/>
+    <rect x="851" y="615" width="29" height="29"/>
+    <rect x="851" y="644" width="15" height="15"/>
+    <line x1="500" y1="425" x2="997" y2="732"/>
+    <line x1="807" y1="732" x2="997" y2="425"/>
+    <path d="M500,732 A307,307 0 0 1 807,425 A190,190 0 0 1 997,615 A117,117 0 0 1 880,732 A73,73 0 0 1 807,659 A44,44 0 0 1 851,615 A29,29 0 0 1 880,644 A15,15 0 0 1 866,659" stroke-width="2"/>
+  </g>
+  <g transform="translate(627 835) scale(0.92 1.08) translate(-627 -835)">
+    <circle cx="627" cy="345" r="82" fill="none" stroke="#014699" stroke-width="26"/>
+    <g fill="#014699">
+      <path d="M532,490 A22.5,22.5 0 0 1 577,490 C577,610 490,715 392,752 C450,700 520,610 532,490 Z"/>
+      <path d="M722,490 A22.5,22.5 0 0 0 677,490 C677,610 764,715 862,752 C804,700 734,610 722,490 Z"/>
+    </g>
+    <g clip-path="url(#omiref-legs)">
+      <path d="M627,790 C727,820 800,835 880,835 C960,835 1015,815 1015,790 M627,790 C527,820 454,835 374,835 C294,835 239,815 239,790" fill="none" stroke="#6999D4" stroke-width="20" stroke-linecap="butt" transform="translate(0 -24)"/>
+    </g>
+    <path d="M627,790 C727,760 800,746 880,746 C960,746 1015,765 1015,790 C1015,815 960,835 880,835 C800,835 727,820 627,790 C527,760 454,746 374,746 C294,746 239,765 239,790 C239,815 294,835 374,835 C454,835 527,820 627,790 Z" fill="none" stroke="#014699" stroke-width="28" stroke-linejoin="round"/>
+  </g>
+  <text x="627" y="1037" text-anchor="middle" font-family="Quicksand, 'Nunito', 'Segoe UI', Arial, sans-serif" font-size="205" fill="#014699">Omi</text>
+</svg>
