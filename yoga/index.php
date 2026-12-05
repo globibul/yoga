@@ -56,7 +56,7 @@ require __DIR__ . '/inc/header.php';
 
 <section id="approche" class="section">
   <div class="wrap">
-    <h2>Mon approche</h2>
+    <h2>Approche</h2>
     <div class="approche-grid">
     <figure class="approche-photo">
       <img src="images/posture.jpg" srcset="images/posture-600.jpg 600w, images/posture.jpg 900w" sizes="(min-width: 860px) 360px, 100vw" width="900" height="1200" loading="lazy" alt="Statue ailée d'un temple, bras levés, soutenant l'avancée du toit, solidement ancrée sur ses appuis">
@@ -126,19 +126,23 @@ require __DIR__ . '/inc/header.php';
         <p>Une surface antidérapante pour des appuis stables, base de chaque posture.</p>
         <p class="card-link"><a href="https://chin-mudra.yoga/" target="_blank" rel="noopener">Tapis Chin Mudra<span class="visually-hidden"> (nouvelle fenêtre)</span> ↗</a></p>
       </li>
-      <li class="card">
+      <li class="card card-img">
+        <img src="images/materiel-sangle.jpg" width="640" height="480" loading="lazy" alt="Jambes tendues maintenues par deux sangles de yoga, une brique entre les cuisses">
         <h3>La sangle</h3>
         <p>Elle prolonge les bras et aide à garder l'alignement quand le corps n'atteint pas encore la forme complète de la posture.</p>
       </li>
-      <li class="card">
+      <li class="card card-img">
+        <img src="images/materiel-briques.jpg" width="640" height="480" loading="lazy" alt="Brique de yoga en liège posée sur un parquet">
         <h3>Les briques</h3>
         <p>Elles rapprochent le sol, soutiennent le corps et permettent d'ajuster la posture à chacun.</p>
       </li>
-      <li class="card">
+      <li class="card card-img">
+        <img src="images/materiel-elastique.jpg" width="640" height="480" loading="lazy" alt="Femme tendant un élastique de résistance entre ses deux mains">
         <h3>Les élastiques</h3>
         <p>Ils offrent une résistance douce pour éveiller le tonus et sentir la direction d'un mouvement.</p>
       </li>
-      <li class="card">
+      <li class="card card-img">
+        <img src="images/materiel-balles.jpg" width="640" height="480" loading="lazy" alt="Deux balles bleues, l'une à picots, l'autre lisse">
         <h3>Les balles</h3>
         <p>Placées sous les pieds ou contre le corps, elles éveillent les sensations et affinent l'écoute.</p>
       </li>
