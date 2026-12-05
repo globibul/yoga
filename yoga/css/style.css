@@ -230,3 +230,12 @@ input, textarea { cursor: text; }
 .card-img { padding-top: 0; overflow: hidden; }
 .card-img img { display: block; width: calc(100% + 2.3rem); max-width: none; margin: 0 -1.15rem 1rem; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
 .cards-mat .card-img { padding-top: 0; }
+
+/* ---------- À propos : texte + photo ---------- */
+.apropos-grid { display: grid; gap: 1.5rem; }
+.apropos-photo { margin: 0; }
+.apropos-photo img { display: block; width: 100%; height: auto; border-radius: var(--rayon); }
+@media (min-width: 960px) {
+  .apropos-grid { grid-template-columns: minmax(0, 1fr) 26rem; gap: 2.5rem; align-items: start; }
+  .apropos-photo { order: 2; position: sticky; top: 6rem; }
+}
