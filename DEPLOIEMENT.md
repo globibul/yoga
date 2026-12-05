@@ -29,12 +29,14 @@ Ne mettez jamais ces valeurs dans un fichier du dépôt, ni dans une conversatio
 
 | Nom | Valeur par défaut | Quand la changer |
 |---|---|---|
-| `FTP_PROTOCOL` | `ftps` (FTP chiffré) | Mettre `ftp` seulement si l'hébergeur n'accepte pas `ftps` (moins sûr), ou `ftps-legacy` |
+| `FTP_PROTOCOL` | `ftp` | Mettre `ftps` (FTP chiffré, plus sûr) si l'hébergeur l'accepte |
 | `FTP_PORT` | `21` | Si l'hébergeur indique un autre port |
 
 ## 2. Préparer le serveur (une seule fois)
 
 Le déploiement envoie les fichiers, mais ne touche ni à la base de données ni à `config.php`.
+
+Tant que la base et `config.php` ne sont pas en place, le site s'affiche normalement, mais le formulaire de contact répond « Un problème technique empêche l'envoi » et invite à écrire par e-mail.
 
 1. Créer une base MySQL dans le panneau de l'hébergeur.
 2. Dans phpMyAdmin, exécuter le contenu de `yoga/sql/schema.sql`.
