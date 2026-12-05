@@ -1,4 +1,4 @@
-# Déploiement automatique du site yoga sur l'hébergeur, par FTP.
+# Déploiement automatique du site yoga sur l'hébergeur (Gandi), par SFTP.
 # Se lance à chaque push sur main qui modifie le dossier yoga/,
 # ou à la main depuis l'onglet « Actions » du dépôt (bouton « Run workflow »).
 # Réglages : voir DEPLOIEMENT.md à la racine du dépôt.
@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Envoi FTP
+    name: Envoi SFTP
     runs-on: ubuntu-latest
     env:
       # 'true' seulement si les 4 secrets existent (ne contient aucune valeur secrète).
@@ -45,21 +45,40 @@ jobs:
       - name: Récupérer le code
         uses: actions/checkout@v6
 
-      - name: Envoyer le dossier yoga/ sur le serveur
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ vars.FTP_PROTOCOL || 'ftp' }}
-          port: ${{ vars.FTP_PORT || '21' }}
-          local-dir: ./yoga/
-          server-dir: ${{ secrets.FTP_SERVER_DIR }}
-          # config.php reste sur le serveur : jamais envoyé, jamais supprimé.
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            config.php
-            README.md
-            sql/**
+      - name: Installer lftp
+        run: sudo apt-get update -q && sudo apt-get install -y -q lftp
+
+      # Facultatif mais recommandé : empreinte du serveur (secret SFTP_KNOWN_HOSTS).
+      # Sans elle, la première clé présentée par le serveur est acceptée telle quelle.
+      - name: Préparer la vérification du serveur
+        env:
+          KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          if [ -n "$KNOWN_HOSTS" ]; then
+            printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+            echo "AUTO_CONFIRM=no" >> "$GITHUB_ENV"
+            echo "Empreinte du serveur fournie : elle sera vérifiée."
+          else
+            echo "AUTO_CONFIRM=yes" >> "$GITHUB_ENV"
+            echo "::warning::Pas de secret SFTP_KNOWN_HOSTS : la clé du serveur n'est pas vérifiée. Voir DEPLOIEMENT.md."
+          fi
+
+      # Envoie le contenu de yoga/ dans FTP_SERVER_DIR.
+      # Seuls les fichiers nouveaux ou modifiés partent. Rien n'est supprimé sur le serveur.
+      # config.php, README.md et sql/ ne sont jamais envoyés.
+      - name: Envoyer le dossier yoga/ sur le serveur (SFTP)
+        env:
+          SFTP_HOST: ${{ secrets.FTP_SERVER }}
+          SFTP_USER: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          SFTP_DIR: ${{ secrets.FTP_SERVER_DIR }}
+          SFTP_PORT: ${{ vars.FTP_PORT || '22' }}
+        run: |
+          lftp -c "
+            set sftp:auto-confirm $AUTO_CONFIRM;
+            set net:max-retries 2;
+            set net:timeout 30;
+            open -u \"$SFTP_USER\" --env-password -p $SFTP_PORT sftp://$SFTP_HOST;
+            mirror -R --verbose --only-newer --no-perms --parallel=4 --exclude-glob config.php --exclude-glob README.md --exclude-glob .git* --exclude sql/ ./yoga/ \"$SFTP_DIR\"
+          "
