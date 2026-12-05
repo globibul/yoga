@@ -22,7 +22,8 @@ jobs:
     name: Envoi FTP
     runs-on: ubuntu-latest
     env:
-      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+      # 'true' seulement si les 4 secrets existent (ne contient aucune valeur secrète).
+      SECRETS_OK: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' && secrets.FTP_SERVER_DIR != '' }}
     steps:
       # Diagnostic : indique si chaque nom est trouvé (oui/non), sans jamais afficher les valeurs.
       - name: Diagnostic des réglages FTP
@@ -34,17 +35,17 @@ jobs:
           echo "FTP_SERVER_DIR   | ${{ secrets.FTP_SERVER_DIR != '' }} | ${{ vars.FTP_SERVER_DIR != '' }}"
           echo "(true = trouvé, false = absent). Les 4 doivent être 'true' dans la colonne Secret."
 
-      - name: Vérifier que les secrets FTP sont configurés
-        if: env.FTP_SERVER == ''
+      # Échec (rouge) si un secret manque : rien n'est envoyé.
+      - name: Vérifier que les 4 secrets FTP sont configurés
+        if: env.SECRETS_OK != 'true'
         run: |
-          echo "::warning::Secrets FTP absents : rien n'est déployé. Voir DEPLOIEMENT.md."
+          echo "::error::Secret(s) FTP manquant(s) : rien n'est déployé. Voir l'étape Diagnostic et DEPLOIEMENT.md."
+          exit 1
 
       - name: Récupérer le code
-        if: env.FTP_SERVER != ''
         uses: actions/checkout@v6
 
       - name: Envoyer le dossier yoga/ sur le serveur
-        if: env.FTP_SERVER != ''
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}

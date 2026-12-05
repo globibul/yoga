@@ -5,8 +5,9 @@ l'envoie automatiquement sur l'hébergeur, par FTP, **à chaque push sur `main`
 qui modifie `yoga/`**. On peut aussi le lancer à la main : onglet **Actions** →
 « Déployer le site yoga » → **Run workflow**.
 
-Tant que les secrets ci-dessous ne sont pas renseignés, le déploiement ne fait
-rien (un simple avertissement s'affiche dans l'onglet Actions).
+Tant que les 4 secrets ci-dessous ne sont pas renseignés, le déploiement **échoue
+(en rouge)** et n'envoie rien. L'étape « Diagnostic des réglages FTP » indique
+quels secrets sont trouvés (`true`) ou absents (`false`), sans afficher leurs valeurs.
 
 Outil utilisé : [SamKirkland/FTP-Deploy-Action](https://github.com/SamKirkland/FTP-Deploy-Action), version v4.4.0.
 
