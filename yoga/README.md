@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V12.2026.12.05.23.18**
+Version : **V13.2026.12.05.23.24**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V13.2026.12.05.23.24 | Numéro de version unique : deux commits V12 avaient été faits en parallèle par deux sessions ; contenu inchangé |
 | V12.2026.12.05.23.23 | « Mon approche » devient « Approche » ; photos libres de droits (Wikimedia Commons) pour sangle, briques, élastiques, balles ; crédits photos dans les mentions légales |
 | V12.2026.12.05.23.18 | Questions fréquentes : chacun pratique avec sa condition (relâcher ce qui est tendu, tonifier ce qui est faible) ; tenue confortable, tapis possible, petit matériel apporté par l'enseignant ; prévenir en cas de blessure, d'opération (prothèse) ou de migraines ; séance d'essai possible |
 | V11.2026.12.05.22.57 | Photo de la statue ailée dans « Mon approche » (à gauche des cartes sur ordinateur, au-dessus sur téléphone) |
