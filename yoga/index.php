@@ -18,7 +18,7 @@ require __DIR__ . '/inc/header.php';
   <div class="wrap hero-inner">
     <h1>Yoga, la rigueur de la posture et l'écoute du souffle</h1>
     <p class="hero-sub">Découvrir et vivre une expérience à travers la pratique d'un cours de yoga</p>
-    <p><a class="btn" href="#contact">Me contacter</a></p>
+    <p><a class="btn" href="#contact">Prendre contact</a></p>
   </div>
 </section>
 
