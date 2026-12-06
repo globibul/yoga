@@ -50,7 +50,7 @@ l'empreinte avec celle affichée par FileZilla ou Gandi.
 
 Le déploiement envoie les fichiers, mais ne touche ni à la base de données ni à `config.php`.
 
-Tant que la base et `config.php` ne sont pas en place, le site s'affiche normalement, mais le formulaire de contact répond « Un problème technique empêche l'envoi » et invite à écrire par e-mail.
+Sans base ni `config.php`, le formulaire envoie quand même chaque message par e-mail (fonction `mail()` de PHP) à l'adresse de `inc/donnees.php`. Il n'affiche une erreur que si l'enregistrement ET l'e-mail échouent.
 
 1. Créer une base MySQL dans le panneau de l'hébergeur.
 2. Dans phpMyAdmin, exécuter le contenu de `yoga/sql/schema.sql`.
