@@ -27,14 +27,13 @@ require __DIR__ . '/inc/header.php';
   </ul>
 
   <h2>Crédits photos</h2>
-  <p>Photos de la section « Le matériel utilisé », issues de Wikimedia Commons, recadrées et redimensionnées :</p>
+  <p>Photos de la section « Le matériel utilisé » :</p>
   <ul class="list">
-    <li>Sangles : « <a href="https://commons.wikimedia.org/wiki/File:Legs_constained_Iyengaar_Yoga.jpg" target="_blank" rel="noopener">Legs constained Iyengaar Yoga</a> », Quadell, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
-    <li>Briques : « <a href="https://commons.wikimedia.org/wiki/File:Cork_yoga_blocks.jpg" target="_blank" rel="noopener">Cork yoga blocks</a> », Ian Alexander, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
-    <li>Élastiques : « <a href="https://commons.wikimedia.org/wiki/File:Woman_exercising_with_resistance_band_in_a_gym_setting.jpg" target="_blank" rel="noopener">Woman exercising with resistance band in a gym setting</a> », Shixart1985, licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener">CC BY 2.0</a></li>
-    <li>Balles : « <a href="https://commons.wikimedia.org/wiki/File:Massage_balls.jpg" target="_blank" rel="noopener">Massage balls</a> », Corn cheese, domaine public (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr" target="_blank" rel="noopener">CC0</a>)</li>
+    <li>Sangles et élastiques : © <?= e($D['nom']) ?>, tous droits réservés</li>
+    <li>Briques : « <a href="https://commons.wikimedia.org/wiki/File:Cork_yoga_blocks.jpg" target="_blank" rel="noopener">Cork yoga blocks</a> », Ian Alexander, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, recadrée et redimensionnée</li>
+    <li>Balles : « <a href="https://commons.wikimedia.org/wiki/File:Massage_balls.jpg" target="_blank" rel="noopener">Massage balls</a> », Corn cheese, domaine public (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr" target="_blank" rel="noopener">CC0</a>), via Wikimedia Commons, recadrée et redimensionnée</li>
   </ul>
-  <p>Les recadrages des photos sous licence CC BY-SA sont diffusés sous la même licence.</p>
+  <p>Le recadrage de la photo sous licence CC BY-SA est diffusé sous la même licence.</p>
 
   <p><a href="index.php">Retour à l'accueil</a></p>
 </div></section>

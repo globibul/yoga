@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V19.2026.12.06.00.31**
+Version : **V20.2026.12.06.02.16**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V20.2026.12.06.02.16 | Matériel : photos personnelles pour les sangles et les élastiques ; crédits photos mis à jour |
 | V19.2026.12.06.00.31 | Mentions légales conformes à la fiche F37351 de service-public (EI, domiciliation, téléphone, RNE, TVA, directeur de la publication, hébergeur) ; lien vers les coordonnées dans Contact ; confidentialité complétée (champs obligatoires, droits, CNIL) |
 | V18.2026.12.06.00.12 | Contact : lignes E-mail et Téléphone retirées (formulaire seul) ; message d'erreur du formulaire adapté |
 | V17.2026.12.05.23.59 | « À propos » : plus de [À COMPLÉTER] après « Formation en préparation mentale » |

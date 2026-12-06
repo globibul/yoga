@@ -134,7 +134,7 @@ require __DIR__ . '/inc/header.php';
         <p class="card-link"><a href="https://chin-mudra.yoga/" target="_blank" rel="noopener">Tapis Chin Mudra<span class="visually-hidden"> (nouvelle fenêtre)</span> ↗</a></p>
       </li>
       <li class="card card-img">
-        <img src="images/materiel-sangle.jpg" width="640" height="480" loading="lazy" alt="Jambes tendues maintenues par deux sangles de yoga, une brique entre les cuisses">
+        <img src="images/materiel-sangle.jpg" width="640" height="480" loading="lazy" alt="Deux sangles de yoga grises à boucle métallique posées sur un parquet">
         <h3>La sangle</h3>
         <p>Elle prolonge les bras et aide à garder l'alignement quand le corps n'atteint pas encore la forme complète de la posture.</p>
       </li>
@@ -144,7 +144,7 @@ require __DIR__ . '/inc/header.php';
         <p>Elles rapprochent le sol, soutiennent le corps et permettent d'ajuster la posture à chacun.</p>
       </li>
       <li class="card card-img">
-        <img src="images/materiel-elastique.jpg" width="640" height="480" loading="lazy" alt="Femme tendant un élastique de résistance entre ses deux mains">
+        <img src="images/materiel-elastique.jpg" width="640" height="480" loading="lazy" alt="Cinq élastiques de résistance de couleurs différentes et leur pochette, sur un parquet">
         <h3>Les élastiques</h3>
         <p>Ils offrent une résistance douce pour éveiller le tonus et sentir la direction d'un mouvement.</p>
       </li>
