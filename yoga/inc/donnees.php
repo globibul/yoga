@@ -16,7 +16,7 @@ return [
     'association'      => 'OMI',             // nom affiché (titre, en-tête, pied de page)
     'denomination'     => 'OMI',             // titre officiel de l'association (annonce au JO), utilisé dans les mentions légales
     'nom'              => 'Boris Chevalier', // enseignant (À propos, pied de page)
-    'email'            => 'chevalier.boris@gmail.com',
+    'email'            => 'trans123@club.fr',
     'telephone'        => '01 64 29 53 73',   // OBLIGATOIRE pour une personne morale (LCEN, art. 1-1) : affiché dans les mentions légales uniquement
 
     // --- Infos pratiques ---
@@ -49,7 +49,7 @@ return [
 
     // --- Confidentialité ---
     'base_legale'      => 'Intérêt légitime de l\'association à répondre aux demandes qui lui sont adressées (article 6, paragraphe 1, point f, du RGPD)',
-    'prestataires'     => 'Gandi SAS, hébergeur du site et de la base de données ; Google, fournisseur de la messagerie Gmail utilisée pour répondre',
+    'prestataires'     => 'Gandi SAS, hébergeur du site et de la base de données ; le fournisseur de la messagerie de l\'association (adresse club.fr), utilisée pour répondre',
     'conservation'     => 'Le temps nécessaire pour traiter la demande et en assurer le suivi, puis 3 ans au plus après le dernier échange',   // à respecter : supprimer les messages anciens depuis admin.php
-    'transferts_hors_ue' => 'Le site et sa base de données sont hébergés en France. La messagerie Gmail (Google) peut traiter des données hors de l\'Union européenne, notamment aux États-Unis ; Google indique encadrer ces transferts par des garanties prévues par le RGPD',
+    'transferts_hors_ue' => 'Le site et sa base de données sont hébergés en France. Aucun transfert hors de l\'Union européenne n\'est prévu par l\'association',
 ];
