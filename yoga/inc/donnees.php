@@ -13,10 +13,11 @@
 
 return [
     // --- Identité et contact ---
-    'association'      => 'Omiplace',        // nom de l'association, éditrice du site (titre, en-tête)
+    'association'      => 'Omiplace',        // nom affiché (titre, en-tête)
+    'denomination'     => 'OMI',             // titre officiel de l'association (annonce au JO), utilisé dans les mentions légales
     'nom'              => 'Boris Chevalier', // enseignant (À propos, pied de page)
     'email'            => 'chevalier.boris@gmail.com',
-    'telephone'        => null,   // ex. '06 12 34 56 78'
+    'telephone'        => null,   // pas de téléphone pour l'association : la ligne n'est pas affichée
 
     // --- Infos pratiques ---
     'ville'            => 'Paris Sud',
@@ -34,15 +35,17 @@ return [
     // --- Mentions légales ---
     // Source : entreprendre.service-public.gouv.fr/vosdroits/F37351 (vérifié le 13 octobre 2026)
     // Le site est édité par une association (personne morale).
-    'forme_juridique'  => null,   // ex. 'Association déclarée (loi du 1er juillet 1901)' ; en Alsace-Moselle : association inscrite (droit local)
-    'siege_social'     => null,   // adresse du siège social de l'association (obligatoire)
-    'rna'              => null,   // numéro RNA, format W + 9 chiffres (donné lors de la déclaration en préfecture)
+    'forme_juridique'  => 'Association déclarée (loi du 1er juillet 1901)',   // ex. 'Association déclarée (loi du 1er juillet 1901)' ; en Alsace-Moselle : association inscrite (droit local)
+    'siege_social'     => '2 rue Pasteur, 77620 Bransles',   // adresse du siège social de l'association (obligatoire)
+    'rna'              => 'W774010658',   // numéro RNA, format W + 9 chiffres
+    'declaration'      => 'sous-préfecture de Fontainebleau, le 13 septembre 2026 (parution n° 20260038, annonce n° 2157)',
     'siret'            => null,   // 14 chiffres, seulement si l'association en a un ; sinon 'Non attribué'
-    'tva'              => null,   // numéro de TVA intracommunautaire, ou 'Non applicable' si l'association n'y est pas assujettie
+    'tva'              => 'Non applicable',   // numéro de TVA intracommunautaire, ou 'Non applicable' si l'association n'y est pas assujettie
     'directeur_publication' => 'Boris Chevalier', // représentant légal de l'association
-    'hebergeur_nom'    => 'Gandi SAS',  // à vérifier dans votre espace Gandi
-    'hebergeur_adresse' => null,  // adresse postale de l'hébergeur
-    'hebergeur_telephone' => null, // téléphone de l'hébergeur
+    // Source : gandi.net/fr/about-us (lu le 6 décembre 2026). Hébergement situé en France ; si votre offre est au Luxembourg, c'est Gandi International SARL.
+    'hebergeur_nom'    => 'Gandi SAS',
+    'hebergeur_adresse' => '63-65 boulevard Masséna, 75013 Paris, France',  // adresse postale de l'hébergeur
+    'hebergeur_telephone' => '+33 1 70 37 76 61', // téléphone de l'hébergeur
 
     // --- Confidentialité ---
     'base_legale'      => null,
