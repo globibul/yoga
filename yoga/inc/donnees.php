@@ -17,7 +17,7 @@ return [
     'denomination'     => 'OMI',             // titre officiel de l'association (annonce au JO), utilisé dans les mentions légales
     'nom'              => 'Boris Chevalier', // enseignant (À propos, pied de page)
     'email'            => 'chevalier.boris@gmail.com',
-    'telephone'        => null,   // OBLIGATOIRE pour une personne morale (LCEN, art. 1-1) : affiché dans les mentions légales uniquement
+    'telephone'        => '01 64 29 53 73',   // OBLIGATOIRE pour une personne morale (LCEN, art. 1-1) : affiché dans les mentions légales uniquement
 
     // --- Infos pratiques ---
     'ville'            => 'Paris Sud',

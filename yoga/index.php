@@ -198,7 +198,7 @@ require __DIR__ . '/inc/header.php';
     <div>
       <h2>Contact</h2>
       <p class="lead">Une question, une séance d'essai, un remplacement ? Écrivez-moi.</p>
-      <p>Les coordonnées de l'association (e-mail, adresse du siège) figurent dans les <a href="mentions-legales.php">mentions légales</a>.</p>
+      <p>Les coordonnées de l'association (e-mail, téléphone, adresse du siège) figurent dans les <a href="mentions-legales.php">mentions légales</a>.</p>
     </div>
 
     <form class="form" action="contact.php" method="post" novalidate>
