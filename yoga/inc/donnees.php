@@ -39,7 +39,7 @@ return [
     'siege_social'     => '2 rue Pasteur, 77620 Bransles',   // adresse du siège social de l'association (obligatoire)
     'rna'              => 'W774010658',   // numéro RNA, format W + 9 chiffres
     'declaration'      => 'sous-préfecture de Fontainebleau, le 13 septembre 2026 (parution n° 20260038, annonce n° 2157)',
-    'siret'            => null,   // 14 chiffres, seulement si l'association en a un ; sinon 'Non attribué'
+    'siret'            => 'Non attribué',   // 14 chiffres si l'association en obtient un
     'tva'              => 'Non applicable',   // numéro de TVA intracommunautaire, ou 'Non applicable' si l'association n'y est pas assujettie
     'directeur_publication' => 'Boris Chevalier', // représentant légal de l'association
     // Source : gandi.net/fr/about-us (lu le 6 décembre 2026). Hébergement situé en France ; si votre offre est au Luxembourg, c'est Gandi International SARL.
