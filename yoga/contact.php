@@ -49,16 +49,16 @@ if (!$erreurs) {
     }
 
     // 2. Envoi par e-mail : à notification_email (config.php) s'il est rempli,
-    //    sinon à l'adresse de contact du site (inc/donnees.php).
+    //    sinon à email_formulaire (inc/donnees.php), sinon à l'adresse de contact du site.
     $envoye = false;
     $dest = (string) (config()['notification_email'] ?? '');
     if ($dest === '') {
-        $dest = (string) $D['email'];
+        $dest = (string) ($D['email_formulaire'] ?? $D['email']);
     }
     if (function_exists('mail') && filter_var($dest, FILTER_VALIDATE_EMAIL)) {
         // Expéditeur sur le domaine du site (meilleure délivrabilité) ; nom d'hôte nettoyé.
         $hote = preg_replace('/^www\./', '', strtolower(preg_replace('/[^A-Za-z0-9.-]/', '', explode(':', (string) ($_SERVER['HTTP_HOST'] ?? ''))[0])));
-        $sujet = '=?UTF-8?B?' . base64_encode('Message du site ' . $D['association'] . ' : ' . $nom) . '?=';
+        $sujet = '=?UTF-8?B?' . base64_encode('Demande cours de yoga – ' . $nom) . '?=';
         $corps = "Nom : $nom\nE-mail : $email\n\n$message\n\n-- \nEnvoyé depuis le formulaire de contact du site. Répondez directement à ce message pour écrire à l'expéditeur.\n";
         $entetes = "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\n";
         if ($hote !== '' && strpos($hote, '.') !== false) {
