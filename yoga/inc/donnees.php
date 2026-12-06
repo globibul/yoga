@@ -21,11 +21,11 @@ return [
 
     // --- Infos pratiques ---
     'ville'            => 'Paris Sud',
-    'horaire_vendredi' => null,
-    'duree_seance'     => null,
+    'horaire_vendredi' => 'De 18 h 30 à 20 h 30',
+    'duree_seance'     => 'De 1 h 15 à 2 h 30 selon les séances',
     'places'           => 4,      // nombre de places du cours du vendredi
-    'tarifs'           => null,
-    'zone_remplacements' => null,
+    'tarifs'           => 'Établis en fonction du cours et fixés à l\'avance',
+    'zone_remplacements' => null,   // facultatif : null = ligne non affichée
     'tapis_fourni'     => null,   // ex. 'Les tapis sont fournis.'
     'cours_essai'      => null,   // conditions d'un cours d'essai
 
@@ -48,8 +48,8 @@ return [
     'hebergeur_telephone' => '+33 1 70 37 76 61', // téléphone de l'hébergeur
 
     // --- Confidentialité ---
-    'base_legale'      => null,
-    'prestataires'     => null,   // hébergeur, messagerie…
-    'conservation'     => null,   // durée de conservation des messages
-    'transferts_hors_ue' => null,
+    'base_legale'      => 'Intérêt légitime de l\'association à répondre aux demandes qui lui sont adressées (article 6, paragraphe 1, point f, du RGPD)',
+    'prestataires'     => 'Gandi SAS, hébergeur du site et de la base de données ; Google, fournisseur de la messagerie Gmail utilisée pour répondre',
+    'conservation'     => 'Le temps nécessaire pour traiter la demande et en assurer le suivi, puis 3 ans au plus après le dernier échange',   // à respecter : supprimer les messages anciens depuis admin.php
+    'transferts_hors_ue' => 'Le site et sa base de données sont hébergés en France. La messagerie Gmail (Google) peut traiter des données hors de l\'Union européenne, notamment aux États-Unis ; Google indique encadrer ces transferts par des garanties prévues par le RGPD',
 ];

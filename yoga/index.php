@@ -165,7 +165,8 @@ require __DIR__ . '/inc/header.php';
       <div><dt>Horaire du vendredi</dt><dd><?= val($D['horaire_vendredi']) ?></dd></div>
       <div><dt>Durée d'une séance</dt><dd><?= val($D['duree_seance']) ?></dd></div>
       <div><dt>Tarifs</dt><dd><?= val($D['tarifs']) ?></dd></div>
-      <div><dt>Zone d'intervention pour les remplacements</dt><dd><?= val($D['zone_remplacements']) ?></dd></div>
+<?php if ($D['zone_remplacements'] !== null): ?>      <div><dt>Zone d'intervention pour les remplacements</dt><dd><?= e($D['zone_remplacements']) ?></dd></div>
+<?php endif; ?>
     </dl>
   </div>
 </section>
