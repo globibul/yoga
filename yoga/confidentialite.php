@@ -1,18 +1,18 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
-$titre = 'Confidentialité – ' . $D['nom'];
-$description = 'Politique de confidentialité du site de ' . $D['nom'] . '.';
+$titre = 'Confidentialité – ' . $D['association'];
+$description = 'Politique de confidentialité du site de l\'association ' . $D['association'] . '.';
 require __DIR__ . '/inc/header.php';
 ?>
 <section class="section"><div class="wrap prose">
   <h1>Confidentialité</h1>
 
   <h2>Formulaire de contact</h2>
-  <p>Responsable du traitement : <?= e($D['nom']) ?> (adresse et coordonnées complètes dans les <a href="mentions-legales.php">mentions légales</a>). Les informations envoyées (nom, e-mail, message) servent uniquement à répondre à la demande.</p>
+  <p>Responsable du traitement : l'association <?= e($D['association']) ?>, représentée par <?= e($D['directeur_publication']) ?> (adresse du siège et coordonnées complètes dans les <a href="mentions-legales.php">mentions légales</a>). Les informations envoyées (nom, e-mail, message) servent uniquement à répondre à la demande.</p>
   <p>Les trois champs sont obligatoires : sans eux, je ne peux pas vous répondre.</p>
   <ul class="list">
     <li>Base légale : <?= val($D['base_legale']) ?></li>
-    <li>Destinataires : <?= e($D['nom']) ?> et les prestataires techniques (<?= val($D['prestataires']) ?>)</li>
+    <li>Destinataires : l'association <?= e($D['association']) ?> et les prestataires techniques (<?= val($D['prestataires']) ?>)</li>
     <li>Durée de conservation : <?= val($D['conservation']) ?></li>
     <li>Transferts hors Union européenne : <?= val($D['transferts_hors_ue'], 'selon la messagerie et l\'hébergeur') ?></li>
   </ul>

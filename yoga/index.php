@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
 
-$titre = 'Boris Chevalier, cours de yoga à ' . $D['ville'];
+$titre = $D['association'] . ', cours de yoga à ' . $D['ville'];
 $description = 'Cours de yoga tous niveaux et remplacements. Rigueur posturale et écoute du souffle. Une attention particulière aux sportifs.';
 
 // Retour du formulaire de contact (message de confirmation ou erreurs)

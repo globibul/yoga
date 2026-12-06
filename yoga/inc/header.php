@@ -20,7 +20,7 @@ $accueil = page_courante() === 'index.php' ? '' : 'index.php';
   <div class="wrap header-inner">
     <a class="brand" href="<?= $accueil ?: '#accueil' ?>">
       <span class="brand-logo"><?php readfile(__DIR__ . '/../images/logo-omi-light.svg'); ?></span>
-      <span class="brand-name"><?= e($D['nom']) ?></span>
+      <span class="brand-name"><?= e($D['association']) ?></span>
     </a>
     <nav aria-label="Navigation principale">
       <ul>

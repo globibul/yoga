@@ -13,7 +13,8 @@
 
 return [
     // --- Identité et contact ---
-    'nom'              => 'Boris Chevalier',
+    'association'      => 'Omiplace',        // nom de l'association, éditrice du site (titre, en-tête)
+    'nom'              => 'Boris Chevalier', // enseignant (À propos, pied de page)
     'email'            => 'chevalier.boris@gmail.com',
     'telephone'        => null,   // ex. '06 12 34 56 78'
 
@@ -32,12 +33,13 @@ return [
 
     // --- Mentions légales ---
     // Source : entreprendre.service-public.gouv.fr/vosdroits/F37351 (vérifié le 13 octobre 2026)
-    'statut_juridique' => null,   // ex. 'Entrepreneur individuel (EI)' ; « EI » est obligatoire pour un entrepreneur individuel
-    'adresse_domiciliation' => null, // adresse de domiciliation de l'entreprise (obligatoire)
-    'siret'            => null,   // 14 chiffres
-    'rne'              => null,   // numéro d'immatriculation au RNE (registre national des entreprises)
-    'tva'              => null,   // numéro de TVA intracommunautaire, ou 'Non applicable' si vous n'êtes pas assujetti
-    'directeur_publication' => 'Boris Chevalier',
+    // Le site est édité par une association (personne morale).
+    'forme_juridique'  => null,   // ex. 'Association déclarée (loi du 1er juillet 1901)' ; en Alsace-Moselle : association inscrite (droit local)
+    'siege_social'     => null,   // adresse du siège social de l'association (obligatoire)
+    'rna'              => null,   // numéro RNA, format W + 9 chiffres (donné lors de la déclaration en préfecture)
+    'siret'            => null,   // 14 chiffres, seulement si l'association en a un ; sinon 'Non attribué'
+    'tva'              => null,   // numéro de TVA intracommunautaire, ou 'Non applicable' si l'association n'y est pas assujettie
+    'directeur_publication' => 'Boris Chevalier', // représentant légal de l'association
     'hebergeur_nom'    => 'Gandi SAS',  // à vérifier dans votre espace Gandi
     'hebergeur_adresse' => null,  // adresse postale de l'hébergeur
     'hebergeur_telephone' => null, // téléphone de l'hébergeur

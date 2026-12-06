@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
-$titre = 'Mentions légales – ' . $D['nom'];
-$description = 'Mentions légales du site de ' . $D['nom'] . ', enseignant de yoga.';
+$titre = 'Mentions légales – ' . $D['association'];
+$description = 'Mentions légales du site de l\'association ' . $D['association'] . '.';
 require __DIR__ . '/inc/header.php';
 ?>
 <section class="section"><div class="wrap prose">
@@ -9,13 +9,14 @@ require __DIR__ . '/inc/header.php';
 
   <h2>Éditeur du site</h2>
   <ul class="list">
-    <li>Éditeur : <?= e($D['nom']) ?><?= $D['statut_juridique'] !== null ? ', ' . e($D['statut_juridique']) : ' ' . val(null, 'statut, ex. entrepreneur individuel (EI)') ?></li>
-    <li>Adresse de domiciliation : <?= val($D['adresse_domiciliation']) ?></li>
+    <li>Éditeur : association <?= e($D['association']) ?></li>
+    <li>Forme juridique : <?= val($D['forme_juridique'], 'ex. association déclarée (loi du 1er juillet 1901)') ?></li>
+    <li>Siège social : <?= val($D['siege_social']) ?></li>
+    <li>Numéro RNA : <?= val($D['rna'], 'W suivi de 9 chiffres') ?></li>
+    <li>SIRET : <?= val($D['siret'], '14 chiffres, ou « Non attribué »') ?></li>
+    <li>Numéro de TVA intracommunautaire : <?= val($D['tva'], 'numéro, ou « Non applicable »') ?></li>
     <li>E-mail : <a href="mailto:<?= e($D['email']) ?>"><?= e($D['email']) ?></a></li>
     <li>Téléphone : <?php if ($D['telephone']): ?><a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $D['telephone'])) ?>"><?= e($D['telephone']) ?></a><?php else: ?><?= val(null) ?><?php endif; ?></li>
-    <li>SIRET : <?= val($D['siret'], 'numéro à 14 chiffres') ?></li>
-    <li>Immatriculation au registre national des entreprises (RNE) : <?= val($D['rne']) ?></li>
-    <li>Numéro de TVA intracommunautaire : <?= val($D['tva'], 'numéro, ou « Non applicable »') ?></li>
     <li>Directeur de la publication : <?= val($D['directeur_publication']) ?></li>
   </ul>
 
@@ -27,13 +28,11 @@ require __DIR__ . '/inc/header.php';
   </ul>
 
   <h2>Crédits photos</h2>
-  <p>Photos de la section « Le matériel utilisé » :</p>
   <ul class="list">
-    <li>Sangles et élastiques : © <?= e($D['nom']) ?>, tous droits réservés</li>
-    <li>Briques : « <a href="https://commons.wikimedia.org/wiki/File:Cork_yoga_blocks.jpg" target="_blank" rel="noopener">Cork yoga blocks</a> », Ian Alexander, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, recadrée et redimensionnée</li>
+    <li>Photos de l'accueil (stupa), de la posture, de la section « À propos » (abri rocheux), des sangles et des élastiques : © <?= e($D['nom']) ?>, tous droits réservés</li>
+    <li>Briques : « <a href="https://commons.wikimedia.org/wiki/File:Cork_yoga_blocks.jpg" target="_blank" rel="noopener">Cork yoga blocks</a> », Ian Alexander, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, recadrée et redimensionnée. Ce recadrage est diffusé sous la même licence.</li>
     <li>Balles : « <a href="https://commons.wikimedia.org/wiki/File:Massage_balls.jpg" target="_blank" rel="noopener">Massage balls</a> », Corn cheese, domaine public (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr" target="_blank" rel="noopener">CC0</a>), via Wikimedia Commons, recadrée et redimensionnée</li>
   </ul>
-  <p>Le recadrage de la photo sous licence CC BY-SA est diffusé sous la même licence.</p>
 
   <p><a href="index.php">Retour à l'accueil</a></p>
 </div></section>

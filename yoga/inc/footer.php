@@ -1,7 +1,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p class="footer-name"><?= e($D['nom']) ?>, enseignant de yoga · <?= e($D['ville']) ?></p>
+    <p class="footer-name">Association <?= e($D['association']) ?> · Cours de yoga avec <?= e($D['nom']) ?> · <?= e($D['ville']) ?></p>
     <ul class="footer-links">
       <li><a href="mentions-legales.php">Mentions légales</a></li>
       <li><a href="confidentialite.php">Confidentialité</a></li>
