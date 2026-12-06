@@ -9,7 +9,7 @@ require __DIR__ . '/inc/header.php';
 
   <h2>Éditeur du site</h2>
   <ul class="list">
-    <li>Éditeur : association <?= e($D['denomination']) ?> (site « <?= e($D['association']) ?> »)</li>
+    <li>Éditeur : association <?= e($D['denomination']) ?></li>
     <li>Forme juridique : <?= val($D['forme_juridique'], 'ex. association déclarée (loi du 1er juillet 1901)') ?></li>
     <li>Siège social : <?= val($D['siege_social']) ?></li>
     <li>Numéro RNA : <?= val($D['rna'], 'W suivi de 9 chiffres') ?></li>
@@ -17,8 +17,8 @@ require __DIR__ . '/inc/header.php';
     <li>SIRET : <?= val($D['siret'], '14 chiffres, ou « Non attribué »') ?></li>
     <li>Numéro de TVA intracommunautaire : <?= val($D['tva'], 'numéro, ou « Non applicable »') ?></li>
     <li>E-mail : <a href="mailto:<?= e($D['email']) ?>"><?= e($D['email']) ?></a></li>
-<?php if ($D['telephone']): ?>    <li>Téléphone : <a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $D['telephone'])) ?>"><?= e($D['telephone']) ?></a></li>
-<?php endif; ?>    <li>Directeur de la publication : <?= val($D['directeur_publication']) ?></li>
+    <li>Téléphone : <?php if ($D['telephone']): ?><a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $D['telephone'])) ?>"><?= e($D['telephone']) ?></a><?php else: ?><?= val(null, 'obligatoire pour une association') ?><?php endif; ?></li>
+    <li>Directeur de la publication : <?= val($D['directeur_publication']) ?></li>
   </ul>
 
   <h2>Hébergement</h2>

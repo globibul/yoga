@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V22.2026.12.06.14.14**
+Version : **V23.2026.12.06.14.45**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V23.2026.12.06.14.45 | Nom « OMI » partout (titre, en-tête, pied de page, mentions légales) ; ligne téléphone remise dans les mentions légales (obligatoire pour une personne morale, LCEN art. 1-1) |
 | V22.2026.12.06.14.14 | Mentions légales : association OMI (RNA, siège, déclaration), TVA non applicable, pas de téléphone, hébergeur Gandi SAS complété (source gandi.net) |
 | V21.2026.12.06.13.20 | Site édité par l'association Omiplace : titre, en-tête et pied de page ; mentions légales d'association (forme juridique, siège, RNA, SIRET, TVA, directeur de la publication) ; confidentialité ; crédits photos mis à jour |
 | V20.2026.12.06.02.16 | Matériel : photos personnelles pour les sangles et les élastiques ; crédits photos mis à jour |

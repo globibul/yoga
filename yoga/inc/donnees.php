@@ -13,11 +13,11 @@
 
 return [
     // --- Identité et contact ---
-    'association'      => 'Omiplace',        // nom affiché (titre, en-tête)
+    'association'      => 'OMI',             // nom affiché (titre, en-tête, pied de page)
     'denomination'     => 'OMI',             // titre officiel de l'association (annonce au JO), utilisé dans les mentions légales
     'nom'              => 'Boris Chevalier', // enseignant (À propos, pied de page)
     'email'            => 'chevalier.boris@gmail.com',
-    'telephone'        => null,   // pas de téléphone pour l'association : la ligne n'est pas affichée
+    'telephone'        => null,   // OBLIGATOIRE pour une personne morale (LCEN, art. 1-1) : affiché dans les mentions légales uniquement
 
     // --- Infos pratiques ---
     'ville'            => 'Paris Sud',
