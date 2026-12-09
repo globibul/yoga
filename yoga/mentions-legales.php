@@ -32,7 +32,6 @@ require __DIR__ . '/inc/header.php';
   <ul class="list">
     <li>Photos de l'accueil (stupa), de la posture, de la section « À propos » (abri rocheux), des sangles et des élastiques : © <?= e($D['nom']) ?>, tous droits réservés</li>
     <li>Briques : « <a href="https://commons.wikimedia.org/wiki/File:Cork_yoga_blocks.jpg" target="_blank" rel="noopener">Cork yoga blocks</a> », Ian Alexander, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, recadrée et redimensionnée. Ce recadrage est diffusé sous la même licence.</li>
-    <li>Balles : « <a href="https://commons.wikimedia.org/wiki/File:Massage_balls.jpg" target="_blank" rel="noopener">Massage balls</a> », Corn cheese, domaine public (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr" target="_blank" rel="noopener">CC0</a>), via Wikimedia Commons, recadrée et redimensionnée</li>
   </ul>
 
   <p><a href="index.php">Retour à l'accueil</a></p>

@@ -149,7 +149,7 @@ require __DIR__ . '/inc/header.php';
         <p>Ils offrent une résistance douce pour éveiller le tonus et sentir la direction d'un mouvement.</p>
       </li>
       <li class="card card-img">
-        <img src="images/materiel-balles.jpg" width="640" height="480" loading="lazy" alt="Deux balles bleues, l'une à picots, l'autre lisse">
+        <div class="photo-a-venir">Photo à venir</div>
         <h3>Les balles</h3>
         <p>Placées sous les pieds ou contre le corps, elles éveillent les sensations et affinent l'écoute.</p>
       </li>
