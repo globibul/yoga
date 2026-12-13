@@ -22,6 +22,8 @@ return [
 
     // --- Infos pratiques ---
     'ville'            => 'Paris Sud',
+    // Communes où ont lieu les cours (référencement local : titre, description, page d'accueil)
+    'communes'         => ['Malakoff', 'Vanves', 'Châtillon', 'Montrouge'],
     'horaire_vendredi' => 'De 18 h 30 à 20 h 30',
     'duree_seance'     => 'De 1 h 15 à 2 h 30 selon les séances',
     'places'           => 4,      // nombre de places du cours du vendredi

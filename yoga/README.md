@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V30.2026.12.09.20.35**
+Version : **V31.2026.12.13.15.22**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V31.2026.12.13.15.22 | Référencement local : Malakoff, Vanves, Châtillon, Montrouge dans le titre, la description, l'accueil et les infos pratiques ; balises Open Graph et données structurées (schema.org) |
 | V30.2026.12.09.20.35 | Matériel : photo des balles retirée, remplacée par « Photo à venir » ; crédit correspondant retiré |
 | V29.2026.12.06.18.12 | Formulaire : messages envoyés à l'adresse Gmail, objet « Demande cours de yoga – nom » ; confidentialité mise à jour (Gmail) |
 | V28.2026.12.06.18.10 | Formulaire : chaque message est envoyé par e-mail à l'adresse de contact, même sans base de données ; erreur seulement si l'enregistrement et l'e-mail échouent |

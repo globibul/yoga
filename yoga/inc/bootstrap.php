@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 // Numéro de version affiché en pied de page (format VX.Année.mois.jour.heure.minute).
-const SITE_VERSION = 'V30.2026.12.09.20.35';
+const SITE_VERSION = 'V31.2026.12.13.15.22';
 
 date_default_timezone_set('Europe/Paris');
 mb_internal_encoding('UTF-8');
@@ -84,6 +84,26 @@ function csrf_ok(?string $token): bool
 }
 
 /** Page courante, pour marquer le lien actif. */
+/** « A, B, C et D » */
+function liste_fr(array $mots): string
+{
+    $mots = array_values($mots);
+    $n = count($mots);
+    if ($n <= 1) {
+        return (string) ($mots[0] ?? '');
+    }
+    return implode(', ', array_slice($mots, 0, -1)) . ' et ' . $mots[$n - 1];
+}
+
+/** Adresse absolue du dossier du site (ex. https://exemple.fr/yoga/), d'après la requête. */
+function url_site(): string
+{
+    $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off');
+    $hote  = preg_replace('/[^A-Za-z0-9.:-]/', '', (string) ($_SERVER['HTTP_HOST'] ?? ''));
+    $dir   = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
+    return ($https ? 'https' : 'http') . '://' . $hote . $dir . '/';
+}
+
 function page_courante(): string
 {
     return basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');

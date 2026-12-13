@@ -1,8 +1,10 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
 
-$titre = $D['association'] . ', cours de yoga à ' . $D['ville'];
-$description = 'Cours de yoga tous niveaux et remplacements. Rigueur posturale et écoute du souffle. Une attention particulière aux sportifs.';
+$communes = liste_fr($D['communes']);
+$titre = 'Cours de yoga à ' . $communes . ' – ' . $D['association'];
+$description = 'Association ' . $D['association'] . ' : cours de yoga tous niveaux et remplacements à ' . $communes . ', au sud de Paris. Rigueur posturale et écoute du souffle.';
+$accueil_seo = true;
 
 // Retour du formulaire de contact (message de confirmation ou erreurs)
 start_session();
@@ -18,6 +20,7 @@ require __DIR__ . '/inc/header.php';
   <div class="wrap hero-inner">
     <h1>Yoga, la rigueur de la posture et l'écoute du souffle</h1>
     <p class="hero-sub">Découvrir et vivre une expérience à travers la pratique d'un cours de yoga</p>
+    <p class="hero-lieu">Cours de yoga à <?= e($communes) ?>, au sud de Paris</p>
     <p><a class="btn" href="#contact">Prendre contact</a></p>
   </div>
 </section>
@@ -161,7 +164,7 @@ require __DIR__ . '/inc/header.php';
   <div class="wrap">
     <h2>Infos pratiques</h2>
     <dl class="infos">
-      <div><dt>Lieu</dt><dd><?= e($D['ville']) ?> (l'adresse exacte est communiquée après contact)</dd></div>
+      <div><dt>Lieu</dt><dd><?= e($communes) ?>, au sud de Paris (l'adresse exacte est communiquée après contact)</dd></div>
       <div><dt>Horaire du vendredi</dt><dd><?= val($D['horaire_vendredi']) ?></dd></div>
       <div><dt>Durée d'une séance</dt><dd><?= val($D['duree_seance']) ?></dd></div>
       <div><dt>Tarifs</dt><dd><?= val($D['tarifs']) ?></dd></div>

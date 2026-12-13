@@ -10,6 +10,24 @@ $accueil = page_courante() === 'index.php' ? '' : 'index.php';
 <meta name="description" content="<?= e($description) ?>">
 <?php if (!empty($noindex)): ?><meta name="robots" content="noindex, nofollow">
 <?php endif; ?>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="<?= e($D['association']) ?>">
+<meta property="og:title" content="<?= e($titre) ?>">
+<meta property="og:description" content="<?= e($description) ?>">
+<meta property="og:image" content="<?= e(url_site()) ?>images/fond-accueil-1000.jpg">
+<?php if (!empty($accueil_seo)): ?>
+<script type="application/ld+json"><?= json_encode([
+    '@context'    => 'https://schema.org',
+    '@type'       => 'SportsOrganization',
+    'name'        => $D['association'],
+    'sport'       => 'Yoga',
+    'description' => $description,
+    'email'       => $D['email'],
+    'telephone'   => $D['telephone'],
+    'areaServed'  => array_map(fn($c) => ['@type' => 'City', 'name' => $c], $D['communes']),
+], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
+<?php endif; ?>
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/quicksand-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css?v=<?= e(SITE_VERSION) ?>">
