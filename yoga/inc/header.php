@@ -10,6 +10,8 @@ $accueil = page_courante() === 'index.php' ? '' : 'index.php';
 <meta name="description" content="<?= e($description) ?>">
 <?php if (!empty($noindex)): ?><meta name="robots" content="noindex, nofollow">
 <?php endif; ?>
+<?php if (!empty($D['google_verification'])): ?><meta name="google-site-verification" content="<?= e($D['google_verification']) ?>">
+<?php endif; ?>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="<?= e($D['association']) ?>">

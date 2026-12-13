@@ -3,7 +3,7 @@ require __DIR__ . '/inc/bootstrap.php';
 
 $communes = liste_fr($D['communes']);
 $titre = 'Cours de yoga à ' . $communes . ' – ' . $D['association'];
-$description = 'Association ' . $D['association'] . ' : cours de yoga tous niveaux et remplacements à ' . $communes . ', au sud de Paris. Rigueur posturale et écoute du souffle.';
+$description = 'Association ' . $D['association'] . ' : cours de yoga tous niveaux à ' . $communes . ', au sud de Paris. Rigueur posturale et écoute du souffle.';
 $accueil_seo = true;
 
 // Retour du formulaire de contact (message de confirmation ou erreurs)
@@ -116,10 +116,6 @@ require __DIR__ . '/inc/header.php';
         <p class="card-meta">Places : <?= val($D['places'], 'confirmer « petit groupe » et le nombre de places') ?></p>
       </li>
       <li class="card">
-        <h3>Remplacements</h3>
-        <p>Pour les studios et les associations : des cours dispensés en groupe, avec une attention particulière portée à votre pratique, pour vous assurer que vous faites bien, sans en faire trop, et laisser le souffle se développer.</p>
-      </li>
-      <li class="card">
         <h3>Yoga pour les sportifs</h3>
         <p>Pour les coureurs et pratiquants d'endurance : travailler la mobilité, la respiration et l'attention aux sensations, en complément de l'entraînement.</p>
       </li>
@@ -168,8 +164,7 @@ require __DIR__ . '/inc/header.php';
       <div><dt>Horaire du vendredi</dt><dd><?= val($D['horaire_vendredi']) ?></dd></div>
       <div><dt>Durée d'une séance</dt><dd><?= val($D['duree_seance']) ?></dd></div>
       <div><dt>Tarifs</dt><dd><?= val($D['tarifs']) ?></dd></div>
-<?php if ($D['zone_remplacements'] !== null): ?>      <div><dt>Zone d'intervention pour les remplacements</dt><dd><?= e($D['zone_remplacements']) ?></dd></div>
-<?php endif; ?>
+
     </dl>
   </div>
 </section>
@@ -200,7 +195,7 @@ require __DIR__ . '/inc/header.php';
   <div class="wrap contact-grid">
     <div>
       <h2>Contact</h2>
-      <p class="lead">Une question, une séance d'essai, un remplacement ? Écrivez-moi.</p>
+      <p class="lead">Une question, une séance d'essai ? Écrivez-moi.</p>
       <p>Les coordonnées de l'association (e-mail, téléphone, adresse du siège) figurent dans les <a href="mentions-legales.php">mentions légales</a>.</p>
     </div>
 

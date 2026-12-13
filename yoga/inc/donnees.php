@@ -24,11 +24,12 @@ return [
     'ville'            => 'Paris Sud',
     // Communes où ont lieu les cours (référencement local : titre, description, page d'accueil)
     'communes'         => ['Malakoff', 'Vanves', 'Châtillon', 'Montrouge'],
+    // Google Search Console : valeur content="…" de la balise de validation (méthode « Balise HTML »), ou null
+    'google_verification' => null,
     'horaire_vendredi' => 'De 18 h 30 à 20 h 30',
     'duree_seance'     => 'De 1 h 15 à 2 h 30 selon les séances',
     'places'           => 4,      // nombre de places du cours du vendredi
     'tarifs'           => 'Établis en fonction du cours et fixés à l\'avance',
-    'zone_remplacements' => null,   // facultatif : null = ligne non affichée
     'tapis_fourni'     => null,   // ex. 'Les tapis sont fournis.'
     'cours_essai'      => null,   // conditions d'un cours d'essai
 
