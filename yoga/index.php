@@ -147,11 +147,6 @@ require __DIR__ . '/inc/header.php';
         <h3>Les élastiques</h3>
         <p>Ils offrent une résistance douce pour éveiller le tonus et sentir la direction d'un mouvement.</p>
       </li>
-      <li class="card card-img">
-        <div class="photo-a-venir">Photo à venir</div>
-        <h3>Les balles</h3>
-        <p>Placées sous les pieds ou contre le corps, elles éveillent les sensations et affinent l'écoute.</p>
-      </li>
     </ul>
   </div>
 </section>

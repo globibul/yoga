@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V33.2026.12.13.15.30**
+Version : **V34.2026.12.26.17.31**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V34.2026.12.26.17.31 | Matériel : carte « Les balles » supprimée |
 | V33.2026.12.13.15.30 | Fichier de validation Google Search Console (google7c14d1f2ad182b71.html) |
 | V32.2026.12.13.15.24 | Remplacements retirés partout (carte Cours, description Google, Contact, infos pratiques) ; emplacement prévu pour la balise de validation Google Search Console |
 | V31.2026.12.13.15.22 | Référencement local : Malakoff, Vanves, Châtillon, Montrouge dans le titre, la description, l'accueil et les infos pratiques ; balises Open Graph et données structurées (schema.org) |
