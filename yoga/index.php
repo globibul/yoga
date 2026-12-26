@@ -173,7 +173,7 @@ require __DIR__ . '/inc/header.php';
     </details>
     <details>
       <summary>Que faut-il apporter ?</summary>
-      <p>Simplement une tenue confortable. Vous pouvez apporter votre tapis. Les sangles, balles, briques et élastiques sont apportés par l'enseignant.</p>
+      <p>Simplement une tenue confortable. Vous pouvez apporter votre tapis. Les sangles, briques et élastiques sont apportés par l'enseignant.</p>
     </details>
     <details>
       <summary>J'ai une blessure ou un problème de santé.</summary>
