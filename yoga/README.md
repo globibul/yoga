@@ -1,6 +1,6 @@
 # Site yoga – Boris Chevalier
 
-Version : **V35.2026.12.26.17.32**
+Version : **V36.2026.12.27.17.46**
 Adresse prévue : `omiplace…/yoga` (dossier `yoga` du site omiplace ; extension du domaine à préciser).
 Source des textes : document « Yoga – Contenus du site web » (V2.2026.12.05.09.28).
 
@@ -66,6 +66,7 @@ Puis ouvrez http://localhost:8000/yoga/. Le formulaire a besoin de MySQL (voir c
 
 | Version | Changements |
 |---|---|
+| V36.2026.12.27.17.46 | Accueil : « Cours de yoga à Montrouge et Paris » |
 | V35.2026.12.26.17.32 | FAQ « Que faut-il apporter ? » : balles retirées de la liste du matériel |
 | V34.2026.12.26.17.31 | Matériel : carte « Les balles » supprimée |
 | V33.2026.12.13.15.30 | Fichier de validation Google Search Console (google7c14d1f2ad182b71.html) |
